@@ -2,7 +2,7 @@
 other = "ltr"
 
 [Versioning-warning]
-other = 'このページのバージョン{{.pageVersion.title}}を読んでいます。現在のバージョンを見つけることができます<a href="{{.latestUrl}}">ここは</a>.'
+other = 'このページのバージョン{{.pageVersion.title}}を読んでいます。現在のバージョンを<a href="{{.latestUrl}}">こちら</a>から見つけることができます。'
 
 [Search]
 other = "検索"
